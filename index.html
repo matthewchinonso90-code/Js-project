@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notepad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+    <input type="text" id="filename" placeholder="filename.txt">
+    <button onclick="newFile()">New</button>
+    <button onclick="saveFile()">Save</button>
+    <button onclick="openFile()">Open</button>
+    <button onclick="downloadFile()">Download</button>
+</div>
+
+<textarea id="editor" placeholder="Start typing..."></textarea>
+
+<div id="fileList" class="hidden"></div>
+
+<script src="notepad.js"></script>
+</body>
+</html>
